@@ -46,6 +46,4 @@ addEventHandler('WS>Solicitation>'..getResourceName(getThisResource()), root, fu
    -- o player que executou a ação, nesse evento é denominado por source.
 end)
 
-triggerEvent('WS>Solicitation>'..res, client, type, inf)
-
 ```

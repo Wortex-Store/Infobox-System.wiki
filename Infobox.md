@@ -34,6 +34,7 @@ end)
 
 addEvent('WS>Solicitation>'..getResourceName(getThisResource()), true)
 addEventHandler('WS>Solicitation>'..getResourceName(getThisResource()), root, function (type, info)
+    -- o player que executou a ação, nesse evento é denominado por source.
     -- info ira retornar a tabela de argumentos enviado
     local valor = info[1]
     if type == 'accept' then -- executar ação caso o player tenha aceito
@@ -43,6 +44,5 @@ addEventHandler('WS>Solicitation>'..getResourceName(getThisResource()), root, fu
     elseif type == 'timer' then -- executar ação caso o tempo tenha se encerrado
 
     end
-   -- o player que executou a ação, nesse evento é denominado por source.
 end)
 ```
